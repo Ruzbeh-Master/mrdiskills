@@ -529,8 +529,6 @@ input,select,textarea,button{max-width:100%}
 .isac-launch-copy>p{margin:0;color:#4e6258!important;font-size:clamp(15px,1.45vw,18px);line-height:1.7}
 .isac-launch-inner>a{flex:0 0 auto;border:1px solid #17382f;transition:background .2s,transform .2s}
 .isac-launch-inner>a:hover{background:#245647;transform:translateY(-2px)}
-.forge-x-launch{background:#f2eee6!important;border-color:#e2d9c9!important}
-.forge-x-launch .forge-x-mark{background:transparent;border:0;padding:0}
 
 /* Google reviews before the FAQ. */
 .reviews-section{background:#f3f6f3!important}

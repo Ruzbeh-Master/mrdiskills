@@ -13,22 +13,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <link rel="icon" type="image/png" href="assets/images/logos/mrdi-favicon.png" />
   <link rel="shortcut icon" href="assets/images/logos/mrdi-favicon.png" />
-  <title>Enquire about Forge-X Labs and MRDI Programs</title>
-  <meta name="description" content="Enquire about Forge-X Labs for students aged 8+, hands-on prototyping, critical thinking and problem-solving, or other MRDI programs and project consultancy."/>
-  <meta name="keywords" content="Forge-X Labs enquiry, Forge X Labs, youth prototyping lab, hands-on learning students 8+, MRDI enquiry, engineering training"/>
+  <title>Enquire with MRDI | Engineering Training and Project Support</title>
+  <meta name="description" content="Enquire with MRDI about hands-on engineering training, prototyping and project consultancy in Surat."/>
+  <meta name="keywords" content="MRDI enquiry, engineering training, prototyping, project consultancy Surat"/>
   <meta name="author" content="Master Research & Development Institute (MRDI)"/>
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
   <meta name="theme-color" content="#ffffff"/>
   <link rel="canonical" href="https://www.mrdiskills.com/enquiry"/>
   <meta property="og:type" content="website"/>
-  <meta property="og:title" content="Enquire about Forge-X Labs and MRDI Programs"/>
-  <meta property="og:description" content="Ask MRDI about Forge-X Labs for students aged 8+, hands-on prototyping, critical thinking, problem-solving and other programs."/>
+  <meta property="og:title" content="Enquire with MRDI | Engineering Training and Project Support"/>
+  <meta property="og:description" content="Ask MRDI about hands-on engineering training, prototyping and project consultancy."/>
   <meta property="og:url" content="https://www.mrdiskills.com/enquiry"/>
   <meta property="og:site_name" content="Master Research & Development Institute (MRDI)"/>
   <meta property="og:image" content="https://www.mrdiskills.com/assets/images/logos/mrdi-favicon.png"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="Enquire about Forge-X Labs and MRDI Programs"/>
-  <meta name="twitter:description" content="Ask MRDI about Forge-X Labs for students aged 8+, hands-on prototyping, critical thinking and problem-solving."/>
+  <meta name="twitter:title" content="Enquire with MRDI | Engineering Training and Project Support"/>
+  <meta name="twitter:description" content="Ask MRDI about hands-on engineering training, prototyping and project consultancy."/>
   <meta name="twitter:image" content="https://www.mrdiskills.com/assets/images/logos/mrdi-favicon.png"/>
   <script type="application/ld+json">
 {
@@ -36,7 +36,7 @@
   "@type": "ContactPage",
   "name": "Enquiry | Apply for MRDI Programs and Training",
   "url": "https://www.mrdiskills.com/enquiry",
-  "description": "Send an enquiry to MRDI about Forge-X Labs for students aged 8+, hands-on learning and prototyping, other skills programs, or project consultancy.",
+  "description": "Send an enquiry to MRDI about skills programs, prototyping or project consultancy.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "Master Research & Development Institute (MRDI)",
@@ -72,9 +72,6 @@
     .enquiry-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: 56px; align-items: start; }
     .enquiry-form { background: var(--surface); border: 1px solid var(--border); padding: 42px; }
     .enquiry-form h2 { font-family: var(--H); font-size: 1.5rem; font-weight: 700; text-transform: uppercase; color: var(--white); margin-bottom: 14px; }
-    .forge-x-enquiry-note { margin: 0 0 24px; padding: 16px 18px; border-left: 3px solid #43c7b4; background: rgba(67,199,180,.08); color: var(--muted); font-size: .88rem; line-height: 1.7; }
-    .forge-x-enquiry-note strong { color: var(--white); }
-    .forge-x-enquiry-note a { color: #43c7b4; text-decoration: underline; text-underline-offset: 3px; }
     .enquiry-intro { font-size: .92rem; color: var(--muted); line-height: 1.7; margin-bottom: 28px; }
     .form-3col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
     .form-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -165,7 +162,6 @@
   <!-- Form -->
   <div class="enquiry-form reveal">
     <h2>Tell Us About Yourself</h2>
-    <p class="forge-x-enquiry-note"><strong>Interested in Forge-X Labs?</strong> Forge-X is the youth wing and joint venture of Master Research &amp; Development Institute (MRDI) and Cogniact Training Solutions. It welcomes students aged 8 and above to build hands-on skills, critical thinking and problem-solving through small-scale working prototypes. Select Forge-X Labs below to enquire. <a href="https://forge.x.mrdiskills.com" target="_blank" rel="noopener noreferrer">Learn more about Forge-X Labs</a>.</p>
     <form id="enquiry-form">
       <div class="form-3col">
         <div class="form-group">
@@ -187,7 +183,6 @@
           <label>What are you interested in? <span>*</span></label>
           <select name="program" class="form-control" required>
             <option value="">Select one option&#x2026;</option>
-            <option>Forge-X Labs — Youth Hands-on Learning (Students 8+)</option>
             <option>3-Month Project Program</option>
             <option>Project Consultancy</option>
             <option>6-Month Skill Program</option>
@@ -263,10 +258,6 @@
 </footer>
 
 <script>
-const enquiryInterest = new URLSearchParams(window.location.search).get('interest');
-if (enquiryInterest === 'forge-x-labs') {
-  document.querySelector('#enquiry-form [name="program"]').value = 'Forge-X Labs — Youth Hands-on Learning (Students 8+)';
-}
 document.getElementById('enquiry-form').addEventListener('submit', function(e) {
   e.preventDefault();
   const f = this;
